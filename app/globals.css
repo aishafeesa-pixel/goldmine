@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --peach-top: #f7d9c6;
+  --peach-mid: #fbe7da;
+  --peach-end: #fdf0e7;
+  --ink: #1d1a1c;
+  --ink-muted: #5c5156;
+  --ink-light: #8a7f83;
+  --accent-orange: #f39419;
+  --accent-gold: #c98f2b;
+  --star-yellow: #f7c325;
+  --heart-red: #ff4d5e;
+  --ease: cubic-bezier(0.65, 0, 0.35, 1);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  background-color: #f7d9c6;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  font-family: var(--font-urbanist), ui-sans-serif, system-ui, sans-serif;
+  color: var(--ink);
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(
+    180deg,
+    #f7d9c6 0vh,
+    #f7d9c6 115vh,
+    #fbe7da 175vh,
+    #fdf0e7 240vh,
+    #fdf0e7 100%
+  );
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-display {
+  font-family: var(--font-gilda), Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: var(--font-urbanist), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom grey-dot cursor active only on fine-pointer desktop devices */
+@media (hover: hover) and (pointer: fine) {
+  .custom-cursor-active,
+  .custom-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+/* Frosted gradient text effect on hero giant titles */
+.hero-frosted-word {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.97) 0%,
+    rgba(255, 255, 255, 0.86) 36%,
+    rgba(255, 255, 255, 0.16) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Nav link left-in right-out underline wipe */
+.nav-wipe-link {
+  position: relative;
+}
+
+.nav-wipe-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.32s var(--ease);
+}
+
+.nav-wipe-link:hover::after,
+.nav-wipe-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Volumetric drifting cloud animations */
+@keyframes cloudDriftFront {
+  0% {
+    transform: translate3d(-2.5%, 0%, 0);
+  }
+  100% {
+    transform: translate3d(2.5%, 0%, 0);
+  }
+}
+
+@keyframes cloudDriftBack {
+  0% {
+    transform: scaleX(-1) translate3d(-3%, 0%, 0);
+  }
+  100% {
+    transform: scaleX(-1) translate3d(3%, -4%, 0);
+  }
+}
+
+.cloud-drift-front {
+  animation: cloudDriftFront 26s ease-in-out infinite alternate;
+}
+
+.cloud-drift-back {
+  animation: cloudDriftBack 34s ease-in-out infinite alternate;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .cloud-drift-front,
+  .cloud-drift-back {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Tabular figures for numbers, prices, and indices */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
