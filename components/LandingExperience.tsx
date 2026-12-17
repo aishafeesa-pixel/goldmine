@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import { MessageCircle } from 'lucide-react';
 import { OPPORTUNITIES, OpportunityItem } from '@/lib/data';
 import CustomCursor from './CustomCursor';
 import Navbar from './Navbar';
@@ -162,6 +163,20 @@ export default function LandingExperience() {
           onOpenContactForm={handleOpenContactFromDetail}
         />
       )}
+
+      {/* Floating WhatsApp Quick-Chat Button */}
+      <a
+        href="https://wa.me/923330105100"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp (+92 333 010 5100)"
+        className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 group flex items-center gap-2.5 h-[52px] px-3.5 sm:px-4 rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_rgba(20,100,50,0.34)] hover:bg-[#1ebe5d] hover:scale-105 active:scale-95 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d1a1c]"
+      >
+        <MessageCircle className="w-6 h-6 shrink-0 fill-white/20" strokeWidth={2} />
+        <span className="hidden sm:inline text-sm font-semibold whitespace-nowrap pr-0.5">
+          WhatsApp
+        </span>
+      </a>
     </div>
   );
 }

@@ -30,7 +30,7 @@ export default function CompanySections({
   const [name, setName] = useState('');
   const [contact, setContact] = useState('');
   const [sector, setSector] = useState(preselectedSubject || 'Own Your Business');
-  const [office, setOffice] = useState('Islamabad Head Office');
+  const [office, setOffice] = useState(OFFICE_LOCATIONS[1].city);
   const [notes, setNotes] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -216,13 +216,15 @@ export default function CompanySections({
                     <MapPin className="w-4 h-4 shrink-0 text-[#c98f2b] mt-0.5" />
                     <span>{loc.address}</span>
                   </p>
-                  <a
-                    href={`tel:${loc.phone.replace(/[^+\d]/g, '')}`}
-                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#1d1a1c] hover:text-[#f39419] transition-colors tabular-nums min-h-[36px]"
-                  >
-                    <Phone className="w-3.5 h-3.5 text-[#c98f2b]" />
-                    <span>{loc.phone}</span>
-                  </a>
+                  {loc.phone && (
+                    <a
+                      href={`tel:${loc.phone.replace(/[^+\d]/g, '')}`}
+                      className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-[#1d1a1c] hover:text-[#f39419] transition-colors tabular-nums min-h-[36px]"
+                    >
+                      <Phone className="w-3.5 h-3.5 text-[#c98f2b]" />
+                      <span>{loc.phone}</span>
+                    </a>
+                  )}
                 </div>
               ))}
 

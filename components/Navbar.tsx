@@ -166,7 +166,7 @@ export default function Navbar({
                 className="w-full min-h-[44px] rounded-xl border border-[#1d1a1c]/15 text-[#1d1a1c] text-sm font-medium flex items-center justify-center gap-2"
               >
                 <Phone className="w-4 h-4 text-[#c98f2b]" />
-                <span className="tabular-nums">Baku Desk: +994-51-786-0786</span>
+                <span className="tabular-nums">Baku Office: +994 517 860 786</span>
               </a>
             </div>
           </div>

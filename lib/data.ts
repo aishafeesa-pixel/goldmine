@@ -346,21 +346,21 @@ export const INVESTMENT_JOURNEY_STEPS = [
 
 export const OFFICE_LOCATIONS = [
   {
-    city: 'Baku Desk',
+    city: 'Baku Office',
     label: 'Azerbaijan Operations',
-    phone: '+994-51-786-0786',
-    address: 'Central Baku Coordination Office, Azerbaijan',
+    phone: '+994 517 860 786',
+    address: 'Goldmine Developer, Amey Business Center, 5th Floor, 8-Nov-Ave, Baku 1025, Azerbaijan',
   },
   {
-    city: 'Islamabad Head Office',
+    city: 'Islamabad Office',
     label: 'Pakistan Headquarters',
-    phone: '0311-6111-111',
+    phone: '+92 333 010 5100',
     address: 'Plot No. 3 & 4, Near Kiani House, Opposite Attock Petrol Pump, DHA Phase 2, GT Road, Islamabad',
   },
   {
     city: 'Karachi Regional Office',
     label: 'Regional & Sales Offices',
-    phone: '0304-6111-111',
+    phone: '',
     address: 'Anum Classic, A Block, 2nd Floor, Office 203-A & Office A-13 Econ Plaza, Main Shahrah-e-Faisal, Karachi',
   },
 ];
