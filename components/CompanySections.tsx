@@ -15,6 +15,7 @@ import {
   INVESTMENT_JOURNEY_STEPS,
   OFFICE_LOCATIONS,
   OPPORTUNITIES,
+  TEAM_MEMBERS,
   WHY_INVEST_PILLARS,
 } from '@/lib/data';
 
@@ -84,13 +85,13 @@ export default function CompanySections({
             <div className="pt-5 border-t border-[#1d1a1c]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
                 <div className="text-xs font-medium text-[#8a7f83]">
-                  Leadership · Gold Mine Group
+                  Leadership · Goldmine Group of Companies
                 </div>
                 <div className="font-serif-display text-2xl text-[#1d1a1c] mt-0.5">
                   Sarfraz Ahmed Gondal
                 </div>
                 <div className="text-sm text-[#5c5156]">
-                  Chairman — Gold Mine Group &amp; Goldmine Developers (Pvt) Ltd.
+                  Chairman — Goldmine Group of companies &amp; Goldmine Developers (Pvt) Ltd.
                 </div>
               </div>
 
@@ -130,6 +131,75 @@ export default function CompanySections({
                       {pillar.description}
                     </p>
                   </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Our Team — The People Behind Goldmine (Native Website Palette) */}
+        <div className="mt-14 sm:mt-16 pt-12 border-t border-[#1d1a1c]/[0.08]">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#c98f2b] mb-1.5">
+                Our Team
+              </p>
+              <h3 className="font-serif-display text-[clamp(26px,2.8vw,36px)] leading-[1.15] text-[#1d1a1c]">
+                The People Behind Goldmine
+              </h3>
+            </div>
+            <p className="text-sm text-[#5c5156] max-w-md">
+              Executive leadership guiding land development, legal compliance, finance,
+              overseas coordination, and investor relations.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            {/* Featured Founder & Chairman Card */}
+            <div className="lg:col-span-3 rounded-[18px] bg-white/65 backdrop-blur-sm border border-[#c98f2b]/35 p-4 flex flex-col justify-between shadow-[0_12px_36px_rgba(110,60,50,0.08)]">
+              <div className="relative aspect-[212/320] w-full max-w-[260px] mx-auto lg:max-w-none rounded-[12px] overflow-hidden border border-[#c98f2b]/30 bg-[#fbe7da]/40">
+                <Image
+                  src={TEAM_MEMBERS[0].image}
+                  alt={TEAM_MEMBERS[0].name}
+                  fill
+                  sizes="(max-width: 1024px) 260px, 24vw"
+                  referrerPolicy="no-referrer"
+                  className="object-cover object-top"
+                />
+              </div>
+              <div className="text-center pt-4 pb-1">
+                <h4 className="font-serif-display text-[20px] text-[#1d1a1c] leading-snug">
+                  {TEAM_MEMBERS[0].name}
+                </h4>
+                <p className="text-[13px] font-semibold text-[#c98f2b] mt-0.5">
+                  {TEAM_MEMBERS[0].role}
+                </p>
+              </div>
+            </div>
+
+            {/* 6 Executive Directors Grid */}
+            <div className="lg:col-span-9 grid grid-cols-2 sm:grid-cols-3 gap-3.5 sm:gap-4">
+              {TEAM_MEMBERS.slice(1).map((member) => (
+                <div
+                  key={member.name}
+                  className="rounded-[18px] bg-white/65 backdrop-blur-sm border border-[#c98f2b]/30 p-4 sm:p-5 flex flex-col items-center justify-center text-center shadow-[0_10px_28px_rgba(110,60,50,0.06)] transition-transform duration-300 hover:-translate-y-1"
+                >
+                  <div className="relative w-[88px] h-[88px] sm:w-[116px] sm:h-[116px] rounded-full border-2 border-[#c98f2b] p-0.5 bg-[#fdf0e7] shadow-sm overflow-hidden mb-3.5">
+                    <Image
+                      src={member.image}
+                      alt={member.name}
+                      fill
+                      sizes="120px"
+                      referrerPolicy="no-referrer"
+                      className="object-cover rounded-full"
+                    />
+                  </div>
+                  <h4 className="text-[14.5px] sm:text-[16px] font-semibold text-[#1d1a1c] leading-snug">
+                    {member.name}
+                  </h4>
+                  <p className="text-[11.5px] sm:text-[12.5px] font-medium text-[#c98f2b] mt-1 leading-snug">
+                    {member.role}
+                  </p>
                 </div>
               ))}
             </div>
@@ -229,11 +299,11 @@ export default function CompanySections({
               ))}
 
               <a
-                href="mailto:info@investinbaku.com"
+                href="mailto:info@goldminedevelopersgoc.com"
                 className="flex items-center gap-2.5 text-sm font-semibold text-[#1d1a1c] hover:text-[#f39419] transition-colors pt-1 min-h-[44px]"
               >
                 <Mail className="w-4 h-4 text-[#c98f2b]" />
-                <span>info@investinbaku.com</span>
+                <span>info@goldminedevelopersgoc.com</span>
               </a>
             </div>
           </div>

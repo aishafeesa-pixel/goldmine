@@ -7,6 +7,44 @@ import bakuTransport from '@/src/assets/images/baku_opportunity_transport_179705
 
 export const GOLDMINE_LOGO_SRC = '/assets/aistudio/logo-full_93fab890.png';
 
+export const TEAM_MEMBERS = [
+  {
+    name: 'Sarfraz Ahmed Gondal',
+    role: 'Founder & Chairman',
+    image: '/assets/team/sarfraz.png',
+  },
+  {
+    name: 'Shahnawaz Ahmed Gondal',
+    role: 'Director of Land & Development',
+    image: '/assets/team/shahnawaz.png',
+  },
+  {
+    name: 'Mishal Anwar',
+    role: 'Head of Legal Affairs',
+    image: '/assets/team/mishal.png',
+  },
+  {
+    name: 'Sheikh Muhammad Waseem',
+    role: 'Director of Coordination & Sales',
+    image: '/assets/team/waseem.png',
+  },
+  {
+    name: 'Shahryar Ahmad',
+    role: 'Director of Finance',
+    image: '/assets/team/shahryar.png',
+  },
+  {
+    name: 'Aryan Ahmed',
+    role: 'Director of Overseas Coordination',
+    image: '/assets/team/aryan.png',
+  },
+  {
+    name: 'Syed Masood Rizvi',
+    role: 'Director of Marketing',
+    image: '/assets/team/masood.png',
+  },
+];
+
 export interface HeroSlide {
   id: number;
   image: string;
@@ -101,7 +139,7 @@ export const OPPORTUNITIES: OpportunityItem[] = [
       'Establish your own company in Azerbaijan with assistance covering business consultation, company registration, corporate banking and applicable TRC processes.',
     detailDescription:
       'Launch a legally structured LLC or subsidiary in Baku with coordinated guidance from Goldmine Developers. Our local team manages corporate registry filings, tax registration, corporate bank account onboarding, and Temporary Residence Card (TRC) advisory so you can operate commercially from day one.',
-    advisorName: 'Sarfraz Ahmed Gondal · Gold Mine Group',
+    advisorName: 'Sarfraz Ahmed Gondal · Goldmine Group of Companies',
     minInvestment: 'From $15,000 Setup Capital',
     highlights: [
       { label: 'Company Registration', detail: 'Full LLC charter & tax ID', icon: 'building' },
@@ -141,26 +179,26 @@ export const OPPORTUNITIES: OpportunityItem[] = [
     ],
   },
   {
-    id: 'buy-a-greenhouse-share',
-    indexLabel: '04',
-    name: 'Buy a Greenhouse Share',
+    id: 'green-house-baku-shirvan',
+    indexLabel: '03',
+    name: 'Green House Baku — Shirvan',
     area: 'Shirvan Region, Azerbaijan',
     category: 'Agriculture',
     priceLabel: '50,000 AZN',
-    priceUnit: '/0.5 acre',
+    priceUnit: '/0.5 acre share',
     rating: '4.8',
-    reviewCount: 96,
+    reviewCount: 112,
     image: bakuGreenhouse.src,
     objectPosition: 'center center',
     gallery: [bakuGreenhouse.src, bakuHeroOldcity.src, bakuBusiness.src],
     summary:
-      'Participate in the Green House Baku — Shirvan project through a 0.5-acre investor share starting from 50,000 AZN.',
+      'Participate in Green House Baku — Shirvan through a 0.5-acre investor share from 50,000 AZN or full commercial greenhouse parcels.',
     detailDescription:
-      'Enter commercial agriculture in Azerbaijan through an accessible 0.5-acre fractional greenhouse unit in Shirvan. Gold Mine Group oversees climate-controlled hydroponic construction, agronomy management, harvest cycles, and regional wholesale distribution.',
+      'Green House Baku — Shirvan is a structured agricultural investment project built around fertile land, climate-controlled hydroponic production, and regional market sales. Enter via an accessible 0.5-acre investor share starting from 50,000 AZN or acquire full-scale greenhouse bays with turnkey agronomy management.',
     advisorName: 'Shirvan Agrotech Operations',
-    minInvestment: '50,000 AZN per 0.5 Acre Share',
+    minInvestment: '0.5 Acre Shares from 50,000 AZN · Full Parcels Available',
     highlights: [
-      { label: '0.5 Acre Unit', detail: 'Structured investor share', icon: 'building' },
+      { label: '0.5 Acre & Full Parcels', detail: 'Flexible greenhouse ownership', icon: 'building' },
       { label: 'Managed Agronomy', detail: 'Turnkey cultivation & staff', icon: 'compass' },
       { label: 'Market Offtake', detail: 'Domestic & export distribution', icon: 'landmark' },
       { label: 'Clear Accounting', detail: 'Quarterly harvest reporting', icon: 'file' },
@@ -169,36 +207,8 @@ export const OPPORTUNITIES: OpportunityItem[] = [
     ],
   },
   {
-    id: 'buy-a-greenhouse',
-    indexLabel: '03',
-    name: 'Buy a Greenhouse',
-    area: 'Green House Baku — Shirvan',
-    category: 'Agriculture',
-    priceLabel: '100,000 AZN',
-    priceUnit: '/acre',
-    rating: '4.8',
-    reviewCount: 84,
-    image: bakuGreenhouse.src,
-    objectPosition: '75% 40%',
-    gallery: [bakuGreenhouse.src, bakuBusiness.src, bakuHeroSkyline.src],
-    summary:
-      'Participate in Green House Baku — Shirvan, a structured agricultural investment project built around land, greenhouse production and market sales.',
-    detailDescription:
-      'Own a full-scale commercial greenhouse parcel within the Green House Baku — Shirvan complex. Engineered for year-round high-yield produce with modern irrigation, climate automation, and direct supply links to Baku and Eurasian food markets.',
-    advisorName: 'Shirvan Agrotech Operations',
-    minInvestment: 'Full Acreage Parcels from 100,000 AZN',
-    highlights: [
-      { label: 'Full Parcel Title', detail: 'Dedicated greenhouse bay', icon: 'file' },
-      { label: 'Climate Controlled', detail: 'Year-round production cycle', icon: 'building' },
-      { label: 'Wholesale Channels', detail: 'Established buyer network', icon: 'landmark' },
-      { label: 'Defined Operations', detail: 'Contractual operator SLA', icon: 'shield' },
-      { label: 'Fertile Shirvan Belt', detail: 'High-sunshine agricultural zone', icon: 'compass' },
-      { label: 'Dedicated Liaison', detail: 'Islamabad & Baku support', icon: 'headphones' },
-    ],
-  },
-  {
     id: 'invest-in-transport',
-    indexLabel: '05',
+    indexLabel: '04',
     name: 'Invest in Transport',
     area: 'Baku Boulevard & Airport',
     category: 'Transport',
@@ -226,7 +236,7 @@ export const OPPORTUNITIES: OpportunityItem[] = [
   },
   {
     id: 'caspian-boulevard-residences',
-    indexLabel: '06',
+    indexLabel: '05',
     name: 'Flame Towers Skyline Suite',
     area: 'Sabail District, Baku',
     category: 'Real Estate',
@@ -254,7 +264,7 @@ export const OPPORTUNITIES: OpportunityItem[] = [
   },
   {
     id: 'icherisheher-heritage-asset',
-    indexLabel: '07',
+    indexLabel: '06',
     name: 'Old City Boutique Asset',
     area: 'Icherisheher, Baku',
     category: 'Real Estate',
@@ -282,7 +292,7 @@ export const OPPORTUNITIES: OpportunityItem[] = [
   },
   {
     id: 'gold-mine-corporate-hq',
-    indexLabel: '08',
+    indexLabel: '07',
     name: 'Corporate Banking & TRC',
     area: 'Nizami Business Core, Baku',
     category: 'Business',
@@ -306,6 +316,34 @@ export const OPPORTUNITIES: OpportunityItem[] = [
       { label: 'Registered Address', detail: 'Central Baku business suite', icon: 'building' },
       { label: 'Cross-Border Desk', detail: 'Pakistan & Azerbaijan offices', icon: 'compass' },
       { label: 'Dedicated Advisor', detail: 'Direct partner guidance', icon: 'headphones' },
+    ],
+  },
+  {
+    id: 'white-city-commercial-suite',
+    indexLabel: '08',
+    name: 'White City Commercial Suite',
+    area: 'Baku White City, Azerbaijan',
+    category: 'Real Estate',
+    priceLabel: '$240,000',
+    priceUnit: '/suite',
+    rating: '4.9',
+    reviewCount: 82,
+    image: bakuBusiness.src,
+    objectPosition: '75% 42%',
+    gallery: [bakuBusiness.src, bakuHeroVilla.src, bakuHeroSkyline.src],
+    summary:
+      'Modern commercial offices and street-level retail spaces in Baku’s master-planned White City district.',
+    detailDescription:
+      'Acquire prime commercial units in Baku White City designed for corporate offices, retail showrooms, or long-term commercial tenancy along the growing Caspian business corridor.',
+    advisorName: 'Goldmine Commercial Desk',
+    minInvestment: 'Commercial Units from $240,000',
+    highlights: [
+      { label: 'Master-Planned Hub', detail: 'High-footfall retail corridor', icon: 'building' },
+      { label: 'Verified Title Deed', detail: 'Full Kupcha transfer support', icon: 'file' },
+      { label: 'Corporate Leasing', detail: 'Strong commercial tenant demand', icon: 'landmark' },
+      { label: 'Escrow Protection', detail: 'Structured milestone contracts', icon: 'shield' },
+      { label: 'Central Boulevard', detail: 'Direct Port Baku access', icon: 'compass' },
+      { label: 'Asset Management', detail: 'Turnkey Baku coordination', icon: 'headphones' },
     ],
   },
 ];
